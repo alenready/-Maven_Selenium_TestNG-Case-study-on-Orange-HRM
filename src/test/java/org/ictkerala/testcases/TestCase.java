@@ -36,6 +36,7 @@ import java.util.Set;
 	        String password = creds[1];
 
 	        // Step 2: Open URL
+			 driver = new ChromeDriver();
 	        driver.get(url);                               // load login page
 	        Thread.sleep(1500);                            // small pause so page loads. Use waits in production.
 
