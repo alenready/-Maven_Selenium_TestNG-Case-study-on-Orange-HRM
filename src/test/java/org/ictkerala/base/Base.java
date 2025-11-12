@@ -16,7 +16,7 @@ public class Base {
 
 	        	        driver.manage().window().maximize();
 
-		        //  implicit wait to allow element searching up to timeout
+		        
 	        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 	    }
 
