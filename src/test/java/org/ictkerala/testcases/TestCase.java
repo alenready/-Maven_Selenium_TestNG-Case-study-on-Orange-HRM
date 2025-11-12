@@ -37,7 +37,7 @@ import java.util.Set;
 
 	        // Step 2: Open URL
 	        driver.get(url);                               // load login page
-	        Thread.sleep(1500);                            // small pause so page loads (for demo). Use waits in production.
+	        Thread.sleep(1500);                            // small pause so page loads. Use waits in production.
 
 	        // Step 3: Login
 	        loginPage.enterUsername(username);            
@@ -47,7 +47,7 @@ import java.util.Set;
 	        // Step 4: Wait for dashboard to load 
 	        Thread.sleep(3000);                          
 
-	        // Dashboard URL expected: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+	        // Dashboard URL : https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
 	        // Leave URL we want to open in a new window:
 	        String leaveUrl = "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveList";
 
